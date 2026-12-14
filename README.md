@@ -13,11 +13,11 @@ Juego multijugador para Android de deducción y engaño. Hasta 30 jugadores comp
 
 ```mermaid
 flowchart LR
-    A[Reparto de roles] --> B[Moverse por el mapa]
-    B --> C[Encuentro entre dos jugadores]
-    C --> D[Cada uno elige entre 4 Pokémon]
-    D --> E[Se ven las respuestas]
-    E --> F{¿Inocente o Team Rocket?}
+    A["Reparto de roles"] --> B["Moverse por el mapa"]
+    B --> C["Encuentro entre dos jugadores"]
+    C --> D["Cada uno elige entre 4 Pokémon"]
+    D --> E["Se ven las respuestas"]
+    E --> F{"¿Inocente o Team Rocket?"}
     F --> B
 ```
 
