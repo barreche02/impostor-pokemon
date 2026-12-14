@@ -22,7 +22,8 @@ Acusar sin estar seguro sale caro: más tiempo en el cronómetro son más oportu
 
 ### Quién gana
 
-Los inocentes ganan si el cronómetro llega a cero. La condición de victoria del Team Rocket todavía está por decidir.
+- **Inocentes:** ganan si el cronómetro llega a cero y queda al menos uno sin contagiar.
+- **Team Rocket:** gana si contagia a todos antes de que acabe el tiempo.
 
 > Las reglas pueden cambiar mientras probamos el juego.
 
@@ -43,7 +44,6 @@ Los inocentes ganan si el cronómetro llega a cero. La condición de victoria de
 
 **Por decidir**
 
-- Cómo gana el Team Rocket
 - Si el impostor empieza sin información o con una pista
 
 El código todavía no está publicado en este repositorio.
