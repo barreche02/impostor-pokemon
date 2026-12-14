@@ -11,16 +11,6 @@ Juego multijugador para Android de deducción y engaño. Hasta 30 jugadores comp
 3. **Encuentro.** Cuando dos jugadores interactúan, aparecen cuatro Pokémon. Dos tienen algo que ver con el de la ronda y dos no. Cada uno elige el suyo.
 4. **Sospecha.** Cada jugador ve qué ha elegido el otro, y los inocentes pueden votar si creen que es inocente o del Team Rocket.
 
-```mermaid
-flowchart LR
-    A["Reparto de roles"] --> B["Moverse por el mapa"]
-    B --> C["Encuentro entre dos jugadores"]
-    C --> D["Cada uno elige entre 4 Pokémon"]
-    D --> E["Se ven las respuestas"]
-    E --> F{"¿Inocente o Team Rocket?"}
-    F --> B
-```
-
 ### Qué pasa al votar
 
 | Tu voto | Si era inocente | Si era del Team Rocket |
