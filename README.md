@@ -139,3 +139,7 @@ Proyecto en equipo de estudiantes de Desarrollo de Aplicaciones Multiplataforma 
 ## Aviso
 
 Proyecto de aficionados sin ánimo de lucro, sin relación con Nintendo, Game Freak ni The Pokémon Company. Pokémon y Team Rocket son marcas de sus propietarios, y las imágenes y la música pertenecen a sus autores.
+
+## Licencia
+
+El código propio está bajo la [licencia MIT](LICENSE). No cubre las imágenes ni la música de Pokémon, que pertenecen a sus autores.
