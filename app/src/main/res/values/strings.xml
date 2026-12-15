@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Proyecto_pokemon</string>
+    <string name="error_campos_vacios">Por favor, rellena todos los campos</string>
+    <string name="error_credenciales">Usuario o contraseña incorrectos</string>
+    <string name="login_correcto">¡Inicio de sesión exitoso!</string>
+    <string name="error_password_corta">La contraseña debe tener al menos %1$d caracteres</string>
+    <string name="error_password_no_coincide">Las contraseñas no coinciden</string>
+    <string name="error_usuario_existe">El usuario ya existe</string>
+    <string name="aceptar_terminos">Acepto los</string>
+    <string name="enlace_terminos"><u>términos y condiciones</u></string>
+    <string name="titulo_terminos">Términos y condiciones de servicio</string>
+    <string name="cerrar">Cerrar</string>
+    <string name="texto_terminos">Última actualización: 10 de diciembre de 2026\n\n1. Aceptación\nAl crear una cuenta o iniciar sesión en Proyecto Pokémon (la \"Aplicación\") aceptas estos términos y condiciones. Si no estás de acuerdo con ellos, no debes usar la Aplicación.\n\n2. Uso de la Aplicación\nLa Aplicación es un proyecto con fines educativos y de entretenimiento. Te comprometes a usarla de forma responsable y a no intentar acceder a cuentas de otros usuarios, alterar su funcionamiento ni aprovechar errores en tu beneficio.\n\n3. Cuenta de usuario\nEres responsable de mantener la confidencialidad de tu nombre de usuario y contraseña, y de toda la actividad realizada con tu cuenta. Las contraseñas las gestiona Firebase Authentication (Google), que las guarda cifradas; ni la Aplicación ni sus autores pueden verlas.\n\n4. Datos personales\nPara que puedas iniciar sesión desde cualquier dispositivo, tu cuenta se guarda en Firebase, un servicio de Google. Los datos del juego se almacenan en servidores situados en la Unión Europea. Solo se guarda tu nombre de usuario y los datos necesarios para el juego; cada jugador solo puede acceder a sus propios datos. No se comparten con terceros ni se usan con fines publicitarios. Puedes solicitar la eliminación de tu cuenta contactando con el equipo de desarrollo.\n\n5. Contenido y propiedad intelectual\nLos nombres, imágenes y marcas que aparecen en la Aplicación pertenecen a sus respectivos propietarios. La Aplicación no tiene relación oficial con ellos ni persigue ánimo de lucro.\n\n6. Partidas y progreso\nLos datos asociados a tu cuenta se guardan en Firebase, por lo que no se pierden al desinstalar la Aplicación. Aun así, al tratarse de un proyecto en desarrollo, no garantizamos su conservación indefinida.\n\n7. Limitación de responsabilidad\nLa Aplicación se ofrece \"tal cual\", sin garantías de ningún tipo. Los autores no se hacen responsables de daños derivados de su uso o de la imposibilidad de usarla.\n\n8. Cambios en los términos\nEstos términos pueden actualizarse. Si continúas usando la Aplicación tras un cambio, se entenderá que aceptas la nueva versión.\n\n9. Contacto\nSi tienes dudas sobre estos términos, contacta con el equipo de desarrollo del proyecto.</string>
+    <string name="error_terminos">Debes aceptar los términos y condiciones</string>
+    <string name="error_usuario_invalido">El usuario debe tener entre 3 y 20 caracteres: letras, números, punto, guion o guion bajo</string>
+    <string name="error_conexion">No hay conexión a internet. Inténtalo de nuevo</string>
+    <string name="error_desconocido">Ha ocurrido un error. Inténtalo de nuevo</string>
+    <string name="cuenta_creada">Cuenta creada con éxito</string>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "117743166365",
+    "firebase_url": "https://proyectopokemon-62a22-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "proyectopokemon-62a22",
+    "storage_bucket": "proyectopokemon-62a22.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117743166365:android:4908bf34cba0f12c5c8574",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_pokemon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfaqk3HmetnO7eeNxli6SpXhZqtjHKL8w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

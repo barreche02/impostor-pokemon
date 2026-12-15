@@ -1,0 +1,22 @@
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.kotlin/
+
+# Gradle
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Configuración local de cada ordenador (ruta del SDK)
+local.properties
+
+# Compilados
+*.apk
+*.aab
+
+# Sistema
+.DS_Store
+Thumbs.db
