@@ -45,6 +45,12 @@ Inicio de sesión  ──►  Selector de personajes
 
 Cada pantalla tiene su música de fondo, que suena en bucle.
 
+### Capturas
+
+| Inicio de sesión | Términos y condiciones | Crear cuenta | Selector de personajes |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/capturas/inicio-sesion.jpg" width="200" alt="Pantalla de inicio de sesión"> | <img src="docs/capturas/terminos.jpg" width="200" alt="Ventana con los términos y condiciones"> | <img src="docs/capturas/crear-cuenta.jpg" width="200" alt="Pantalla para crear una cuenta"> | <img src="docs/capturas/selector-personajes.jpg" width="200" alt="Cuadrícula de Pokémon con Charmander elegido"> |
+
 ## Estado
 
 **Hecho**
@@ -108,6 +114,8 @@ app/src/main/
     ├── drawable/               Imágenes de los Pokémon, fondo y logo
     ├── raw/                    Música de fondo (.ogg)
     └── values/strings.xml      Textos de la app, incluidos los términos
+
+docs/capturas/                  Capturas de pantalla de este README
 ```
 
 ## Tecnología
